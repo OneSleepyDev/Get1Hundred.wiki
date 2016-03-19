@@ -1,5 +1,6 @@
 # To do
 * Scale main menu properly
+* Fix all those text positions.. geesh.
 * Destroy all objects on exit
 * MainMenu should display "Play", "Options", and "Exit"
 * EndGame should display score and "Play again?" "Exit" buttons
@@ -25,10 +26,10 @@
 * Find sound effects and music
 
 # Done
-* Add "floaty" swipe movement - http://phaser.io/news/2015/12/phaser-swipe-plugin - 1h
-* Multiple baddies that can be destroyed - http://phaser.io/examples/v2/arcade-physics/group-vs-group#gv - 2h
-* Score on the top left: http://phaser.io/examples/v2/text/text-gradient - 30m
-* Timer above in center: http://phaser.io/examples/v2/text/text-gradient - 45m
+* Add "floaty" swipe movement - http://phaser.io/news/2015/12/phaser-swipe-plugin
+* Multiple baddies that can be destroyed - http://phaser.io/examples/v2/arcade-physics/group-vs-group#gv
+* Score on the top left: http://phaser.io/examples/v2/text/text-gradient
+* Timer above in center: http://phaser.io/examples/v2/text/text-gradient
 * Use a semi-accurate timer. 1h (Needs to be improved..)
-* Scale game window and floor properly - 2h
-* Create basic gamestates: MainMenu, Game, EndGame - http://phaser.io/news/2015/08/game-states-and-menus - 2h
+* Scale game window and floor properly
+* Create basic gamestates: MainMenu, Game, EndGame - http://phaser.io/news/2015/08/game-states-and-menus
