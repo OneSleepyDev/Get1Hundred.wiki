@@ -1,7 +1,4 @@
 # To do
-* Scale main menu properly
-* Fix all those text positions.. geesh.
-* Destroy all objects on exit
 * MainMenu should display "Play", "Options", and "Exit"
 * EndGame should display score and "Play again?" "Exit" buttons
 * Create game states: PauseMenu, OptionsMenu
@@ -33,3 +30,6 @@
 * Use a semi-accurate timer. 1h (Needs to be improved..)
 * Scale game window and floor properly
 * Create basic gamestates: MainMenu, Game, EndGame - http://phaser.io/news/2015/08/game-states-and-menus
+* Scale main menu properly
+* Fix all those text positions.. geesh.
+* Destroy all objects on exit
