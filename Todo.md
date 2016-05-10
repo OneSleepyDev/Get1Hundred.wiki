@@ -1,5 +1,5 @@
 # To do
-* MainMenu should display "Play", "Options", and "Exit"
+* MainMenu should display "Play" and "Exit"
 * EndGame should display score and "Play again?" "Exit" buttons
 * Create game states: PauseMenu, OptionsMenu
 * Lock orientation to landscape or pause and display message to turn phone
