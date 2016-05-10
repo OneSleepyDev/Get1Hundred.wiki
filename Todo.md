@@ -20,7 +20,6 @@
 # Maybe(?)
 * Animate the background and players
 * Find some art for the player and baddies
-* Find sound effects and music
 
 # Done
 * Add "floaty" swipe movement - http://phaser.io/news/2015/12/phaser-swipe-plugin
@@ -33,3 +32,4 @@
 * Scale main menu properly
 * Fix all those text positions.. geesh.
 * Destroy all objects on exit
+* Find sound effects and music(Decided on some simple sounds)
