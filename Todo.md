@@ -1,10 +1,5 @@
 # To do
-* MainMenu should display "Play" and "Exit"
-* EndGame should display score and "Play again?" "Exit" buttons
-* Create game states: PauseMenu, OptionsMenu
-* Lock orientation to landscape or pause and display message to turn phone
 * Multiplayer!
-* Create Android package using crosswalk or...something.
 * Enable sync with Google play: https://www.npmjs.com/package/com.intel.googleplaygamesplugin
 * Create acheivements:  
 
@@ -33,3 +28,9 @@
 * Fix all those text positions.. geesh.
 * Destroy all objects on exit
 * Find sound effects and music(Decided on some simple sounds)
+
+Phonegap/cordova
+* Lock orientation to landscape or pause and display message to turn phone (Landscape)
+* MainMenu should display "Play" and "Exit"
+* EndGame should display score and "Play again?" "Exit" buttons
+* Create Android package using crosswalk or...something. Phonegap/cordova
